@@ -5,8 +5,16 @@
     var openBtn = document.getElementById(openId);
     var closeBtn = document.getElementById(closeId);
     var frame = document.getElementById(frameId);
-    if (!d || !openBtn || typeof d.showModal !== "function") { if (openBtn) openBtn.hidden = true; return; }
-    openBtn.addEventListener("click", function () {
+    var isLink = openBtn && openBtn.tagName === "A";
+    if (!d || !openBtn || typeof d.showModal !== "function") {
+      // A real link still works without the pop-up; a button has nothing to fall back on
+      if (openBtn && !isLink) openBtn.hidden = true;
+      return;
+    }
+    openBtn.addEventListener("click", function (e) {
+      // Let Ctrl/Cmd/Shift-click and middle-click open the page in a new tab as usual
+      if (isLink && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0)) return;
+      e.preventDefault();
       if (frame && !frame.getAttribute("src")) { frame.setAttribute("src", frame.getAttribute("data-src")); }
       d.showModal();
     });
