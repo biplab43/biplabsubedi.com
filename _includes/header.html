@@ -1,0 +1,14 @@
+<header class="site site-head">
+  <div class="wrap">
+    <a class="wordmark" href="{% if page.url == '/' %}#top{% else %}/{% endif %}">Biplab Subedi</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#work"{% if include.current == 'work' %} aria-current="page"{% endif %}>What I do</a></li>
+        <li><a href="/#writing">Writing</a></li>
+        <li><a href="/#talks">Talks</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

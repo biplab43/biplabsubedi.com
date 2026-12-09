@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -276,20 +278,7 @@
 </head>
 <body>
 
-<header class="site">
-  <div class="wrap">
-    <a class="wordmark" href="#top">Biplab Subedi</a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">What I do</a></li>
-        <li><a href="#writing">Writing</a></li>
-        <li><a href="#talks">Talks</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+{% include header.html %}
 
 <main id="top">
   <div class="hero">
@@ -341,6 +330,7 @@
         <div class="offer">
           <h3>Agile consulting</h3>
           <p>For leaders who want results, not rituals. Your business outcomes first, my Agile toolbox second. A clear view of where work gets stuck. Forecasts built on real data instead of hopeful dates. Product plans that follow evidence. Impact your customers and board can feel.</p>
+          <p class="more"><button type="button" class="textlink" id="services-open" aria-haspopup="dialog">See all services</button></p>
         </div>
         <div class="offer">
           <h3>Training and workshops</h3>
@@ -402,23 +392,14 @@
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <ul>
-      <li>PSM II, Scrum.org</li>
-      <li>Trained under Gunther Verheyen, Sjoerd Nijland and Fred Fowler</li>
-      <li>Tour du Mont Blanc leadership expedition, Road 2 Mastery</li>
-      <li>Badass Agile Coaching Masterclass, Agile Moose</li>
-    </ul>
-    <div>
-      <p class="links"><a href="https://www.linkedin.com/in/biplab43/" target="_blank" rel="me noopener">LinkedIn<span class="sr-only"> (opens in new tab)</span></a><a href="https://x.com/biplab43/" target="_blank" rel="me noopener">X<span class="sr-only"> (opens in new tab)</span></a><a href="https://medium.com/@biplab43" target="_blank" rel="me noopener">Medium<span class="sr-only"> (opens in new tab)</span></a></p>
-      <p>© 2026 Biplab Subedi</p>
-    </div>
-  </div>
-</footer>
+{% include footer.html %}
 <dialog id="ikigai-dialog" aria-label="My Ikigai">
   <button type="button" class="dialog-close" id="ikigai-close" aria-label="Close">×</button>
   <div class="ik-scroll"><iframe class="ik-frame" id="ikigai-frame" title="My Ikigai" data-src="ikigai-biplab.html"></iframe></div>
+</dialog>
+<dialog id="services-dialog" class="svc-dialog" aria-label="Agile consulting services">
+  <button type="button" class="dialog-close" id="services-close" aria-label="Close">×</button>
+  <iframe class="svc-frame" id="services-frame" title="Agile consulting services" data-src="agile-consulting-services.html"></iframe>
 </dialog>
 
 

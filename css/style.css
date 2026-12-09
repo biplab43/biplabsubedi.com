@@ -144,6 +144,10 @@ form .btn { justify-self: start; }
 #ikigai-dialog::backdrop { background: rgba(16, 32, 46, 0.65); }
 .ik-scroll { overflow: auto; max-height: calc(92vh - 4rem); }
 .ik-frame { display: block; width: 100%; min-width: 640px; aspect-ratio: 1200 / 1470; border: 0; background: transparent; }
+.offer p.more { margin-top: 0.75rem; }
+.svc-dialog { width: min(94vw, 1100px); height: 90vh; max-height: 90vh; padding: 2.75rem 0 0; border: 0; border-radius: 12px; background: var(--bg); color: var(--text); overflow: hidden; }
+.svc-dialog::backdrop { background: rgba(16, 32, 46, 0.65); }
+.svc-frame { display: block; width: 100%; height: 100%; border: 0; background: transparent; }
 .dialog-close { position: absolute; top: 0.5rem; right: 0.75rem; font: inherit; font-size: 1.75rem; line-height: 1; color: var(--muted); background: none; border: 0; padding: 0.25rem 0.5rem; cursor: pointer; border-radius: 6px; }
 .dialog-close:hover { color: var(--ink); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
