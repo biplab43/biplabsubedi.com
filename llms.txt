@@ -20,7 +20,7 @@ Each engagement starts with a free AMA session. Details: https://biplabsubedi.co
 - Team Boost: for established teams that feel busy but slow. First phase 3 months. Hidden waste and bottlenecks made visible with data, small safe experiments, healthier flow, and retros that lead to real change.
 - Predictable Delivery: for leaders and teams who keep asking "when will it be done?". First phase 2 months. Flow metrics like cycle time and throughput, and forecasts based on real data.
 - Outcome-Based Planning: for founders, product leaders and product managers. First phase 2 months. A few clear goals in priority order linked to business strategy, simple measures, and a planning rhythm.
-- How it works: free AMA session, understand (first 2 weeks), build together, review. Optional add-on: a Team AI Coach tailored to the team.
+- How it works: free AMA session, understand (first 2 weeks), build together, review. Optional add-on: an Agile AI Coach tailored to the organisation, for teams, leaders and departments beyond engineering. About 4 to 8 extra hours depending on company size and feedback rounds, agreed upfront.
 
 ## Background
 
