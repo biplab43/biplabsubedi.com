@@ -1,3 +1,6 @@
+/* Fallback fonts sized to match Nunito Sans and Fraunces, so text does not jump when the real fonts load */
+@font-face { font-family: "Nunito Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Helvetica"); size-adjust: 101.78%; ascent-override: 99.33%; descent-override: 34.68%; line-gap-override: 0%; }
+@font-face { font-family: "Fraunces Fallback"; src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Times"); size-adjust: 92.17%; ascent-override: 106.11%; descent-override: 27.67%; line-gap-override: 0%; }
 :root {
   --bg: #F7F5F0;
   --bg-alt: #EFECE4;
@@ -55,13 +58,13 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-family: "Nunito Sans", "Nunito Sans Fallback", "Segoe UI", system-ui, -apple-system, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, h3 { color: var(--ink); margin: 0; }
-h1, h2 { font-family: "Fraunces", Georgia, "Times New Roman", serif; font-weight: 400; font-variation-settings: "opsz" 144; }
+h1, h2 { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-weight: 400; font-variation-settings: "opsz" 144; }
 h2 { font-size: clamp(1.75rem, 3.2vw, 2.25rem); line-height: 1.2; letter-spacing: -0.01em; margin-bottom: 1.25rem; }
 h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem; }
 p { margin: 0 0 1.1em; }
@@ -75,7 +78,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 header.site { padding: 1.5rem 0; }
 header.site .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 2rem; }
-.wordmark { font-family: "Fraunces", Georgia, serif; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.wordmark { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
 nav a:hover { color: var(--ink); }
@@ -104,8 +107,8 @@ section { padding: 4rem 0; border-top: 1px solid var(--rule); }
 
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
 @media (min-width: 860px) { .about-grid { grid-template-columns: 15rem minmax(0, 1fr); gap: 4rem; align-items: start; } }
-.portrait { aspect-ratio: 4 / 5; width: 100%; max-width: 15rem; border-radius: 10px; background: var(--bg-alt); border: 1px solid var(--rule); display: flex; align-items: center; justify-content: center; font-family: "Fraunces", Georgia, serif; font-size: 3rem; color: var(--accent); }
-.about-grid .first { font-family: "Fraunces", Georgia, serif; font-size: 1.5rem; line-height: 1.35; color: var(--ink); }
+.portrait { aspect-ratio: 4 / 5; width: 100%; max-width: 15rem; border-radius: 10px; background: var(--bg-alt); border: 1px solid var(--rule); display: flex; align-items: center; justify-content: center; font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-size: 3rem; color: var(--accent); }
+.about-grid .first { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-size: 1.5rem; line-height: 1.35; color: var(--ink); }
 .aside { color: var(--muted); }
 figure.ikigai { margin: 3rem 0 0; max-width: 40rem; }
 .ik-svg { display: block; width: 100%; height: auto; }
@@ -116,7 +119,7 @@ figure.ikigai figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0
 @media (min-width: 760px) { .offers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; } }
 .offer { border-top: 2px solid var(--accent); padding-top: 1.25rem; }
 .offer p { margin: 0; }
-.pull { font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.6rem); line-height: 1.4; color: var(--ink); max-width: 36rem; margin: 0; }
+.pull { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.6rem); line-height: 1.4; color: var(--ink); max-width: 36rem; margin: 0; }
 
 .list { list-style: none; margin: 2rem 0 1.5rem; padding: 0; max-width: 46rem; }
 .list li { padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }

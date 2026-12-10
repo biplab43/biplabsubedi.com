@@ -53,6 +53,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+/* Fallback fonts sized to match Nunito Sans and Fraunces, so text does not jump when the real fonts load */
+@font-face { font-family: "Nunito Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Helvetica"); size-adjust: 101.78%; ascent-override: 99.33%; descent-override: 34.68%; line-gap-override: 0%; }
+@font-face { font-family: "Fraunces Fallback"; src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Times"); size-adjust: 92.17%; ascent-override: 106.11%; descent-override: 27.67%; line-gap-override: 0%; }
 :root {
   --bg: #F7F5F0; --card: #FFFFFF; --bg-alt: #EFECE4;
   --ink: #1F3A5F; --text: #33393F; --muted: #5F6670;
@@ -77,9 +80,9 @@
   color-scheme: dark;
 }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font-family: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Nunito Sans", "Nunito Sans Fallback", "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
 h1, h2, h3 { color: var(--ink); margin: 0; }
-h1, h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-variation-settings: "opsz" 144; }
+h1, h2 { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-weight: 400; font-variation-settings: "opsz" 144; }
 p { margin: 0 0 1em; }
 a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--accent-hover); }
@@ -89,7 +92,7 @@ a:hover { color: var(--accent-hover); }
 /* Header and footer, same as the home page */
 .site-head { padding: 1.5rem 0; }
 .site-head .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.75rem 2rem; }
-.wordmark { font-family: "Fraunces", Georgia, serif; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+.wordmark { font-family: "Fraunces", "Fraunces Fallback", Georgia, serif; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
 nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
@@ -168,6 +171,7 @@ html.embed .intro { padding-top: 0.25rem; }
 html.embed .wrap { max-width: none; }
 html.embed main { padding-bottom: 1.5rem; }
 </style>
+<noscript><style>[role="tabpanel"][hidden] { display: block; margin-bottom: 1rem; }</style></noscript>
 </head>
 <body>
 
@@ -205,7 +209,7 @@ html.embed main { padding-bottom: 1.5rem; }
           <div class="outcome"><h3 class="label">Outcome</h3><p>You know what's really holding your teams back, and what to fix first.</p></div>
         </section>
 
-        <section class="panel" role="tabpanel" id="p-startup" aria-labelledby="tab-startup" tabindex="0">
+        <section class="panel" role="tabpanel" id="p-startup" hidden aria-labelledby="tab-startup" tabindex="0">
           <h2>Team Startup</h2>
           <p class="for"><strong>For whom:</strong> New teams, or teams just formed after a re-organisation</p>
           <span class="chip">First phase: 3 months. 4 hours a week in the first month, then 2 hours a week</span>
@@ -221,7 +225,7 @@ html.embed main { padding-bottom: 1.5rem; }
           <div class="outcome"><h3 class="label">Outcome</h3><p>The team knows what it's working towards, collaborates smoothly, and delivers in small, steady steps.</p></div>
         </section>
 
-        <section class="panel" role="tabpanel" id="p-boost" aria-labelledby="tab-boost" tabindex="0">
+        <section class="panel" role="tabpanel" id="p-boost" hidden aria-labelledby="tab-boost" tabindex="0">
           <h2>Team Boost</h2>
           <p class="for"><strong>For whom:</strong> Established teams that feel busy but slow, or stuck in old habits</p>
           <span class="chip">First phase: 3 months. 3 hours a week</span>
@@ -237,7 +241,7 @@ html.embed main { padding-bottom: 1.5rem; }
           <div class="outcome"><h3 class="label">Outcome</h3><p>The team finishes more of what matters, with less stress.</p></div>
         </section>
 
-        <section class="panel" role="tabpanel" id="p-predictable" aria-labelledby="tab-predictable" tabindex="0">
+        <section class="panel" role="tabpanel" id="p-predictable" hidden aria-labelledby="tab-predictable" tabindex="0">
           <h2>Predictable Delivery</h2>
           <p class="for"><strong>For whom:</strong> Leaders and teams who keep asking "when will it be done?"</p>
           <span class="chip">First phase: 2 months. 2 hours a week</span>
@@ -253,7 +257,7 @@ html.embed main { padding-bottom: 1.5rem; }
           <div class="outcome"><h3 class="label">Outcome</h3><p>Leaders get realistic forecasts, and teams stop being judged on guesses.</p></div>
         </section>
 
-        <section class="panel" role="tabpanel" id="p-planning" aria-labelledby="tab-planning" tabindex="0">
+        <section class="panel" role="tabpanel" id="p-planning" hidden aria-labelledby="tab-planning" tabindex="0">
           <h2>Outcome-Based Planning</h2>
           <p class="for"><strong>For whom:</strong> Founders, product leaders and product managers</p>
           <span class="chip">First phase: 2 months. 2 hours a week</span>
@@ -315,6 +319,10 @@ html.embed main { padding-bottom: 1.5rem; }
   var start = 0, hash = location.hash.slice(1);
   panels.forEach(function (p, j) { if (p.id === hash) start = j; });
   show(start, false, true);
+  window.addEventListener("hashchange", function () {
+    var h = location.hash.slice(1);
+    panels.forEach(function (p, j) { if (p.id === h) show(j, false); });
+  });
   window.scrollTo(0, 0);
   function unfocusPanel() { var a = document.activeElement; if (a && a.getAttribute("role") === "tabpanel") a.blur(); }
   unfocusPanel();
