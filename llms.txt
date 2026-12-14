@@ -13,6 +13,8 @@ He helps leaders and teams turn busy into real value: clear, visible goals and t
 
 ## Agile consulting services
 
+Not limited to software teams: he coaches any team with a complex goal where leaders want better decisions over time, including leadership teams, marketing, operations, education and non-profits.
+
 Each engagement starts with a free AMA session. Details: https://biplabsubedi.com/agile-consulting-services.html
 
 - Delivery Health Check: for CTOs and founders who sense something isn't working, but can't name it yet. 2 weeks, about 10 hours in total. Ends with a clear report of the top 3 issues and practical next steps.
